@@ -1,0 +1,36 @@
+
+/* Alatsi */
+@font-face {
+    font-family: "Alatsi";
+    src: url("../fonts/alatsi.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Instrument Sans */
+@font-face {
+    font-family: "Instrument Sans";
+    src: url("../fonts/instrument-sans.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Spline Sans Mono */
+@font-face {
+    font-family: "Spline Sans Mono";
+    src: url("../fonts/spline-sans-mono.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Plus Jakarta Sans */
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url("../fonts/plus-jakarta-sans.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
